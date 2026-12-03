@@ -5,3 +5,5 @@
 # One-Star Earth: An Alien's Verdict
 
 A one-star review of planet Earth, filed by a disappointed alien tourist. Run `node main.ts` to write the entry to `/output/entry.txt`.
+
+The entry is exactly two sentences: a broad complaint about Earth's amenities, customs and transport, landing on one specific grievance — a towed saucer — before the verdict.
