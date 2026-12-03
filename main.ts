@@ -14,6 +14,7 @@ function main(): void {
   const encoded = Buffer.from(text, "utf8");
   if (encoded.toString("utf8") !== text) throw new Error("entry is not valid UTF-8");
   if (countSentences(text) > 2) throw new Error("entry must be no more than two sentences");
+  if (/[\r\n]/.test(text)) throw new Error("entry must be a single line of text");
 
   mkdirSync("/output", { recursive: true });
   writeFileSync("/output/entry.txt", text, "utf8");
